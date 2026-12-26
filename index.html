@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Controle de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Painel de Tarefas</h1>
+        <section class="task-input">
+            <input type="text" id="newTask" placeholder="Nova tarefa" autocomplete="off" />
+            <button id="addBtn">Adicionar</button>
+        </section>
+        <section class="stats">
+            <span id="pendingCount">Pendentes: 0</span>
+            <span id="completedCount">Concluídas: 0</span>
+        </section>
+        <ul id="taskList" class="task-list"></ul>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
